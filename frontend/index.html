@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Premium Task Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-decorations">
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+  </div>
+
+  <div class="app-container">
+    <header>
+      <div class="logo">
+        <span class="icon">⚡</span>
+        <h1>TaskFlow</h1>
+      </div>
+      <p class="subtitle">Production deployment practice application</p>
+    </header>
+
+    <main>
+      <!-- Task Creation Form -->
+      <section class="form-section card">
+        <h2>Create New Task</h2>
+        <form id="task-form">
+          <div class="form-group">
+            <label for="task-title">Title</label>
+            <input type="text" id="task-title" placeholder="e.g., Configure Nginx Reverse Proxy" required>
+          </div>
+          <div class="form-group">
+            <label for="task-desc">Description</label>
+            <textarea id="task-desc" placeholder="Details about this task..." rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Add Task</button>
+        </form>
+      </section>
+
+      <!-- Task Lists -->
+      <section class="tasks-section">
+        <div class="column card">
+          <div class="column-header">
+            <h2>Pending</h2>
+            <span class="badge" id="pending-count">0</span>
+          </div>
+          <div class="task-list" id="pending-list"></div>
+        </div>
+
+        <div class="column card">
+          <div class="column-header">
+            <h2>Completed</h2>
+            <span class="badge badge-success" id="completed-count">0</span>
+          </div>
+          <div class="task-list" id="completed-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Running on Production Stack: HTML5 / CSS3 / Vanilla JS / Node.js Express / SQLite3</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
